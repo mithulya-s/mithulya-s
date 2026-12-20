@@ -1,6 +1,8 @@
-# 🍃 Hi, I'm Mithulya!
+<p align="center">
+  <img src="assets/header-scene.svg" alt="Hi, I'm Mithulya. A moonlit night over blue mountains and a lake." width="100%" />
+</p>
 
-I love building machine-learning pipelines, writing tidy, well-tested code, and get a little excited about elegant math.
+I love building machine-learning pipelines, writing tidy, well-tested code, and I get a little excited about elegant maths.
 
 A lifelong learner who loves data and figuring things out.
 
