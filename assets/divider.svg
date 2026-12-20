@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="14" viewBox="0 0 800 14" role="presentation">
+  <style>
+    :root { --line: #D5E6E4; --dot: #3D8B83; }
+    @media (prefers-color-scheme: dark) { :root { --line: #2A3F44; --dot: #7FD1C7; } }
+    .line { stroke: var(--line); stroke-width: 1.5; }
+    .dot  { fill: var(--dot); animation: glide 14s ease-in-out infinite alternate; }
+    @keyframes glide { from { transform: translateX(0); } to { transform: translateX(760px); } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; transform: translateX(380px); } }
+  </style>
+  <line class="line" x1="20" y1="7" x2="780" y2="7"/>
+  <circle class="dot" cx="20" cy="7" r="3.5"/>
+</svg>
