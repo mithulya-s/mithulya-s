@@ -10,70 +10,65 @@ Simple, really.
 
 ## What I tinker with
 
-### Programming Languages
+<sub><b>LANGUAGES</b></sub>
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" />
+</p>
 
-<div>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white" height="36" style="margin:6px" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-CC2927?style=flat&logo=mysql&logoColor=white" height="36" style="margin:6px" />
-  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white" height="36" style="margin:6px" />
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34C26?style=flat&logo=html5&logoColor=white" height="36" style="margin:6px" />
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white" height="36" style="margin:6px" />
-</div>
+<sub><b>ML & DATA SCIENCE</b></sub>
+<p>
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge" />
+  <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" />
+  <img alt="CatBoost" src="https://img.shields.io/badge/CatBoost-FFB100?style=for-the-badge" />
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNNjQgMTI2QTYxLjYgNjEuNiAwIDAgMSAyIDY0IDYxLjYgNjEuNiAwIDAgMSA2NCAyYTYxLjYgNjEuNiAwIDAgMSA2MiA2MiA2MS42IDYxLjYgMCAwIDEtNjIgNjJNNjQgMy44QTYwIDYwIDAgMCAwIDMuOCA2NCA2MCA2MCAwIDAgMCA2NCAxMjQuMiA2MCA2MCAwIDAgMCAxMjQuMiA2NCA2MCA2MCAwIDAgMCA2NCAzLjgiLz48cGF0aCBkPSJNNjQgMTEyLjRhNDguNCA0OC40IDAgMSAxIC4xLTk2LjkgNDguNCA0OC40IDAgMCAxLS4xIDk2LjltMC05NmE0Ny43IDQ3LjcgMCAxIDAgLjEgOTUuNCA0Ny43IDQ3LjcgMCAwIDAtLjEtOTUuNCIvPjxwYXRoIGQ9Ik02NCA5OC40YTM0LjQgMzQuNCAwIDEgMSAwLTY4LjggMzQuNCAzNC40IDAgMCAxIDAgNjguOG0wLTY4YTMzLjcgMzMuNyAwIDEgMCAwIDY3LjMgMzMuNyAzMy43IDAgMCAwIDAtNjcuMyIvPjxwYXRoIGQ9Ik02NCA4NC40YTIwLjQgMjAuNCAwIDEgMSAwLTQwLjggMjAuNCAyMC40IDAgMCAxIDAgNDAuN20wLTQwYTE5LjcgMTkuNyAwIDEgMCAwIDM5LjMgMTkuNyAxOS43IDAgMCAwIDAtMzkuMyIvPjxwYXRoIGQ9Ik02NCA3MS40YTcuNCA3LjQgMCAxIDEgMC0xNC44IDcuNCA3LjQgMCAwIDEgMCAxNC43bTAtMTRhNi43IDYuNyAwIDEgMCAwIDEzLjMgNi43IDYuNyAwIDAgMCAwLTEzLjQiLz48cGF0aCBkPSJNMTA3IDk2LjggNjUuMyA2NC4yaDEyLjRhLjQuNCAwIDAgMCAuNC0uNCAxNCAxNCAwIDAgMC0uNy00LjMuNC40IDAgMCAwLS41LS4zTDY1LjIgNjNsMjQuNS0zMC44YS40LjQgMCAwIDAgMC0uNiA0MSA0MSAwIDAgMC0xMS4zLTYuMy40LjQgMCAwIDAtLjUuMkw2NC4xIDYyLjMgNTIuMyAxMC44YS40LjQgMCAwIDAtLjUtLjQgNTUgNTUgMCAwIDAtMjIuOSAxMS40LjQuNCAwIDAgMCAwIC42bDMzLjUgNDAuMi00MS0xOS44YS40LjQgMCAwIDAtLjYuMiA0OCA0OCAwIDAgMC00IDI5LjMuNC40IDAgMCAwIC41LjRsNDMuNy04LTIxLjcgMTAuNWEuNC40IDAgMCAwLS4yLjVsMi4yIDMuOGEuNC40IDAgMCAwIC42IDBsMjEuNC0xNC44LTcuMyAzMmEuNC40IDAgMCAwIC4zLjYgMzUgMzUgMCAwIDAgMTMuNC40LjQuNCAwIDAgMCAuNC0uNWwtNS40LTMyIDMyLjggNDEuM2EuNC40IDAgMCAwIC42IDAgNTUgNTUgMCAwIDAgOS05IC40LjQgMCAwIDAgMC0uNyIvPjxwYXRoIGQ9Ik02NC40IDEyNS40aC0uOFY2NC44TDIxIDEwNy42bC0uNS0uNS4yLS4yIDQyLjYtNDIuNkgyLjd2LS43aDYwLjVMMjAuNCAyMWwuNS0uNSA0Mi44IDQyLjhWMi43aC43djYwLjVMMTA3IDIwLjRsLjUuNS0uMi4yLTQyLjYgNDIuNmg2MC42di42SDY0LjhsNDIuOCA0Mi44LS41LjUtLjItLjItNDIuNi00Mi42eiIvPjwvc3ZnPg%3D%3D" />
+  <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
+<sub><b>DATA & STORAGE</b></sub>
+<p>
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
+  <img alt="Apache Spark" src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img alt="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
 
-### Data Science & Machine Learning
+<sub><b>CLOUD & DEPLOYMENT</b></sub>
+<p>
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTA4LjYgMjYuMXEtMi44IDAtNS4zLjgtMi41LjctNC40IDIuMmExMSAxMSAwIDAgMC0zIDMuNHEtMS4yIDIuMS0xLjIgNC43IDAgMy4zIDIuMSA2IDIuMSAzIDYuOCA0LjRsNiAxLjlxMy4yIDEgNC4zIDIuMiAxLjIgMS4xIDEuMiAzIDAgMi40LTIuMiA0LTIuMSAxLjMtNi4yIDEuMy0yLjQgMC01LS41YTIzIDIzIDAgMCAxLTQuNi0xLjVsLTEtLjQtLjgtLjFxLTEgMC0xIDEuM3YyLjFsLjMgMS4ycS4yLjYgMS4zIDEuMiAxLjYgMSA0LjggMS43dDYuNS43cTMuMSAwIDYtLjkgMi43LS44IDQuNy0yLjN0My0zLjcgMS4yLTQuOXEwLTMuMy0yLTUuOS0yLTIuNS02LjUtNGwtNi0ycS0zLjMtMS00LjYtMi4zYTQgNCAwIDAgMS0xLjMtM3EwLTIuNSAyLTMuN3Q1LjYtMS4ycTQuNSAwIDggMS43bDEuNy41cTEgMCAxLTEuNHYtMnEwLS44LS40LTEuM3QtMS4zLTFxLS42LS41LTEuOC0uOGwtMi40LS43LTIuNy0uNXptLTg2LjguMWEyNiAyNiAwIDAgMC0xMyAzLjZxLS40LjUtLjQgMS41djJxMCAxLjUgMSAxLjRsLjYtLjIgMS41LS41IDQuNS0xLjVhMTkgMTkgMCAwIDEgNC41LS41cTUgMCA3IDIgMS44IDEuOSAxLjkgNi43djNhNTcgNTcgMCAwIDAtOS4zLTEuMnEtNi42IDAtMTAuMyAzLjMtMy45IDMuMy0zLjkgOC42IDAgNS4xIDMuMiA4LjEgMyAzIDguNCAzIDcuNCAwIDEyLjQtNS44bDEuMyAyLjUgMS41IDJxLjYuNiAxLjIuNmwxLjEtLjQgMi43LTEuN3EuOC0uNy44LTEuM2wtLjMtMS0xLjQtM3EtLjQtMS41LS40LTMuOGgtLjFWNDBxMC02LjktMy41LTEwLjQtMy41LTMuNC0xMS0zLjRtMTkuNSAxcS0xIDAtMSAxbC40IDEuOCAxMCAzMi41cS4zIDEuMi44IDEuN3QxLjYuNGgzLjZxMS4yIDAgMS43LS40dC44LTEuN2w2LjUtMjcuMSA2LjUgMjcuMXEuMyAxLjMuOCAxLjd0MS43LjRoMy42cTEuMSAwIDEuNi0uNC41LS4zLjktMS42TDkwLjkgMzBsLjMtMSAuMS0uN3EwLTEtMS0xaC00cS0xIDAtMS42LjQtLjUuMy0uOCAxLjZsLTcuMyAyOC4yLTYuNy0yOC4ycS0uMi0xLjItLjgtMS42LS40LS41LTEuNi0uNUg2NHEtMS4yIDAtMS43LjV0LS44IDEuNkw1NSA1Ny4ybC03LTI3LjlxLS40LTEuMi0uOS0xLjZ0LTEuNi0uNXpNMjEuNiA0Ny41bDQgLjIgMy45Ljh2MS43QTE1IDE1IDAgMCAxIDI5IDU0cS0uNCAxLjUtMS41IDIuN2E5IDkgMCAwIDEtNCAyLjdxLTIuMy43LTQuMy43LTMgMC00LjQtMS41LTEuNi0xLjUtMS42LTQuNXQyLTQuOHEyLjItMS44IDYuMy0xLjdNMTE4IDczLjNjLTQuNC4xLTkuNyAxLjEtMTMuNiAzLjktMS4yLjktMSAyIC4zIDEuOSA0LjUtLjYgMTQuNS0xLjggMTYuMi41IDEuOCAyLjMtMiAxMS42LTMuNiAxNS44LS41IDEuMy42IDEuOCAxLjcuOCA3LjQtNi4yIDkuMy0xOS4yIDcuOC0yMS4xLS43LTEtNC40LTEuOC04LjgtMS44TTEuNiA3NmMtLjkgMC0xLjMgMS4yLS4zIDJhOTMgOTMgMCAwIDAgNjIuNiAyNGMxNy4zIDAgMzcuNC01LjUgNTEuMy0xNS43IDIuMi0xLjcuMy00LjMtMi0zLjJBMTI1IDEyNSAwIDAgMSAxLjUgNzUuOSIvPjwvc3ZnPg%3D%3D" />
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNNDQgNC43YTYgNiAwIDAgMSA1LjYgNEw4NS41IDExNWE2IDYgMCAwIDEtNS42IDcuOGg0MS40YTYgNiAwIDAgMCA0LjgtMi41IDYgNiAwIDAgMCAuOC01LjNMOTAuOSA4LjdhNiA2IDAgMCAwLTUuNS00em0tMS40LjRhNiA2IDAgMCAwLTUuNiA0TDEuMSAxMTUuN2E2IDYgMCAwIDAgNS42IDcuOGgyOWE2IDYgMCAwIDAgMy40LTEuMiA2IDYgMCAwIDAgMi4xLTIuOWw3LTIwLjctMTMuNC0xMi44Yy0uMi0uMy0xLjMtMi4zLS4zLTRzMy0xLjcgMy0xLjdoMTcuMmw5LTI2LjJMNDguNCA4LjNjMC0uMi0xLTEuMy0yLjMtMi4zLTEuNC0uOS0zLjQtLjktMy40LS45TTM3LjggODFhMi43IDIuNyAwIDAgMC0xLjkgNC43bDM3LjggMzUuM3ExLjcgMS41IDQgMS42aDIuMWE4IDggMCAwIDAgNC0yLjRjMS41LTIgLjktNSAuOS01TDczLjIgODF6Ii8%2BPC9zdmc%2B" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
 
-<div align="left">
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" height="36" style="margin:6px" />
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" height="36" style="margin:6px" />
-  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white" height="36" style="margin:6px" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" height="36" style="margin:6px" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white" height="36" style="margin:6px" />
-  <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-1F77E5?style=flat&logo=lightgbm&logoColor=white" height="36" style="margin:6px" />
-  <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-23B8D9?style=flat&logoColor=white" height="36" style="margin:6px" />
-  <img alt="CatBoost" src="https://img.shields.io/badge/CatBoost-FFB100?style=flat&logoColor=black" height="36" style="margin:6px" />
-  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logo=python&logoColor=white" height="36" style="margin:6px" />
-</div>
+<sub><b>EDITORS & WORKFLOW</b></sub>
+<p>
+  <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik05MC44IDEyNy4xYTggOCAwIDAgMCA2LjMtLjJsMjYuNC0xMi43YTggOCAwIDAgMCA0LjUtNy4yVjIxYTggOCAwIDAgMC00LjUtNy4yTDk3IDEuMWE4IDggMCAwIDAtOSAxLjZsLTUwLjUgNDYtMjItMTYuN2E1IDUgMCAwIDAtNi44LjNsLTcgNi40YTUuMyA1LjMgMCAwIDAgMCA4bDE5IDE3LjMtMTkgMTcuNGE1LjMgNS4zIDAgMCAwIDAgNy45bDcgNi40YTUgNSAwIDAgMCA2LjguM2wyMi0xNi43IDUwLjQgNDZhOCA4IDAgMCAwIDIuOCAxLjhNOTYgMzUgNTcuNyA2NCA5NiA5M3oiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg%3D%3D" />
+  <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img alt="Colab" src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-### Development & IDEs
+<sub><b>ALSO</b></sub>
+<p>
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+</p>
 
-<div align="left">
-  <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=white" height="36" style="margin:6px" />
-  <img alt="VSCode" src="https://img.shields.io/badge/VSCode-007ACC?style=flat&logo=visual-studio-code&logoColor=white" height="36" style="margin:6px" />
-  <img alt="IntelliJ" src="https://img.shields.io/badge/IntelliJ-000000?style=flat&logo=intellij-idea&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37726?style=flat&logo=jupyter&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Colab" src="https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=google-colab&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" height="36" style="margin:6px" />
-</div>
-
-### Databases & Big Data
-
-<div align="left">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" height="36" style="margin:6px" />
-  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black" height="36" style="margin:6px" />
-  <img alt="Apache Spark" src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apache-spark&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white" height="36" style="margin:6px" />
-</div>
-
-### Cloud & DevOps
-
-<div align="left">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white" height="36" style="margin:6px" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" height="36" style="margin:6px" />
-  <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-FF6B6B?style=flat&logo=github-actions&logoColor=white" height="36" style="margin:6px" />
-</div>
-
-### Data & BI Tools
-
-<div align="left">
-  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" height="36" style="margin:6px" />
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" height="36" style="margin:6px" />
-</div>
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ### Learning & Community
 
