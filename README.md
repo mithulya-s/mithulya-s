@@ -102,7 +102,7 @@ A lifelong learner who loves data and figuring things out. Simple, really.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-> Random Fact: When I'm not exploring a framework or geeking over Math, I'm either clicking pictures, reading, or cross-stitching. 🤍
+> Random Fact: When I'm not exploring a framework or crying over Math, I'm either clicking pictures, reading, or cross-stitching. 🤍
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mithulya-s&style=for-the-badge&color=blue" alt="Profile views" />
