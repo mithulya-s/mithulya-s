@@ -1,13 +1,11 @@
 # ☁️ Hi, I'm Mithulya! 
 
-I love building machine-learning pipelines, writing tidy, well-tested code, and I get a little excited about elegant maths.
+I love building machine-learning pipelines, writing tidy, well-tested code, and get a little excited about mathematics.
 
-A lifelong learner who loves data and figuring things out.
-
-Simple, really.
+A lifelong learner who loves data and figuring things out. Simple, really.
 
 <p align="center">
-  <img src="assets/header-scene.svg" alt="Hi, I'm Mithulya. A moonlit night over blue mountains and a lake." width="100%" />
+  <img src="assets/header-scene.svg" alt="Hi, I'm Mithulya." width="100%" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
@@ -78,11 +76,11 @@ Simple, really.
 ### Where I go to get humbled
 
 <p>
-  <a href="https://www.kaggle.com/KAGGLE-USERNAME"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-  <a href="https://huggingface.co/HF-USERNAME"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
-  <a href="https://www.codewars.com/users/CODEWARS-USERNAME"><img alt="Codewars" src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/LEETCODE-USERNAME/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://www.deep-ml.com/profile/DEEPML-USERNAME"><img alt="Deep-ML" src="https://img.shields.io/badge/Deep--ML-1F2937?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjUiIGN5PSI2IiByPSIyIi8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjE4IiByPSIyIi8%2BPGNpcmNsZSBjeD0iMTkiIGN5PSIxMiIgcj0iMiIvPjxwYXRoIGQ9Ik03IDdsMTAgNE03IDE3bDEwLTQiLz48L3N2Zz4%3D" /></a>
+  <a href="https://www.kaggle.com/sandalim"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+  <a href="https://huggingface.co/mith-k"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
+  <a href="https://www.codewars.com/users/sandali_k"><img alt="Codewars" src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/sandali_k/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.deep-ml.com"><img alt="Deep-ML" src="https://img.shields.io/badge/Deep--ML-1F2937?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjUiIGN5PSI2IiByPSIyIi8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjE4IiByPSIyIi8%2BPGNpcmNsZSBjeD0iMTkiIGN5PSIxMiIgcj0iMiIvPjxwYXRoIGQ9Ik03IDdsMTAgNE03IDE3bDEwLTQiLz48L3N2Zz4%3D" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
@@ -97,10 +95,10 @@ Simple, really.
 
 ## 📫 Reach Me
 
-<div align="left">
-  <a href="mailto:mithulyasandali@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" height="36" style="margin:6px" /></a>
-  <a href="https://www.linkedin.com/in/mithulya-k"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="36" style="margin:6px" /></a>
-</div>
+<p>
+  <a href="mailto:mkumarapeli4@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mithulya-k"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTE2IDNIMTJhOSA5IDAgMCAwLTkgOC44djEwNC40YTkgOSAwIDAgMCA5IDguOGgxMDRhOSA5IDAgMCAwIDktOC44VjExLjhhOSA5IDAgMCAwLTktOC44TTM5LjIgMTA3SDIxVjQ4LjdoMTh6bS05LTY2LjJhMTAuNSAxMC41IDAgMSAxIDEwLjUtMTAuNUExMC41IDEwLjUgMCAwIDEgMzAgNDAuOHpNMTA3IDEwN0g4OC45Vjc4LjdjMC02LjgtLjEtMTUuNS05LjQtMTUuNXMtMTAuOSA3LjQtMTAuOSAxNVYxMDdoLTE4VjQ4LjdoMTcuM3Y4aC4yYTE5IDE5IDAgMCAxIDE3LjItOS40YzE4LjMgMCAyMS43IDEyIDIxLjcgMjcuN3oiLz48L3N2Zz4%3D" /></a>
+</p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
