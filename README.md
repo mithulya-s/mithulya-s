@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/header-scene.svg" alt="Hi, I'm Mithulya. A moonlit night over blue mountains and a lake." width="100%" />
-</p>
-
 # ☁️ Hi, I'm Mithulya! 
 
 I love building machine-learning pipelines, writing tidy, well-tested code, and I get a little excited about elegant maths.
@@ -9,6 +5,10 @@ I love building machine-learning pipelines, writing tidy, well-tested code, and 
 A lifelong learner who loves data and figuring things out.
 
 Simple, really.
+
+<p align="center">
+  <img src="assets/header-scene.svg" alt="Hi, I'm Mithulya. A moonlit night over blue mountains and a lake." width="100%" />
+</p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
